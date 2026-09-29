@@ -29,6 +29,7 @@ public class OddSum {
         for (int i = 1; i +=2; i == arr.length){
             return arr[i];
         }
+        return RunningTotal;
         //
         // TODO: Replace the line below. Use a for-loop that starts at index 1
         //       and steps by 2 (i += 2), adding arr[i] to a running total.
