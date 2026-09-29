@@ -26,7 +26,7 @@ public class OddSum {
      * @return the sum of all integers at odd indices in arr
      */
     public static int oddSum(int[] arr) {
-        for (int i = 1; i +=2 i == arr.length){
+        for (int i = 1; i +=2; i == arr.length){
             return arr[i];
         }
         //
