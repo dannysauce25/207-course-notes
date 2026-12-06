@@ -26,9 +26,12 @@ public class OddSum {
      * @return the sum of all integers at odd indices in arr
      */
     public static int oddSum(int[] arr) {
-        int RunningTotal = 0
-        for (int i = 1; i +=2; i < arr.length){
-            int RunningTotal += arr[i];
+        int RunningTotal = 0;
+        if (arr.length == 1){
+            return 0;
+        }
+        for (int i = 1; i < arr.length; i +=2){
+            RunningTotal += arr[i];
         }
         return RunningTotal;
         //
@@ -37,6 +40,5 @@ public class OddSum {
         //       Recall arr.length gives the number of elements.
         //       You can index into arrays as we do in Python
         //       (e.g. arr[i] gives you the item at index i).
-        return 0;
     }
 }
